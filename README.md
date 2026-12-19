@@ -13,7 +13,8 @@ Most of my code lives in private repositories (employer and my own products). Th
 | Project | What it is | Highlights |
 |---|---|---|
 | [Vonex.AI design workflow](https://github.com/paulolebtag/vonex-ai-design-workflow) | The AI-first design workflow my whole team follows: every task becomes a working prototype in Claude Code | 28-component design system in code, Claude Code skills and rules files, Figma automation |
-| [Account provisioning](https://github.com/paulolebtag/vonex-account-provisioning) | One validated form replacing ~160 manual records per customer on a carrier's telephony platform | Setup time down ~90%; dozens of merged PRs with CI deploys |
+| [Account provisioning](https://github.com/paulolebtag/vonex-account-provisioning) | One validated form replacing ~160 manual records per customer on a carrier's telephony platform | Setup time down ~90%; 19 merged PRs with CI deploys |
+| [Provisioning, Java refactor](https://github.com/paulolebtag/vonex-account-provisioning-java) | The same service refactored from Node.js to Java 25 + Spring Boot 4 in five days, same API | 32 merged PRs; 18 of 18 flows with 0 differences against a golden master |
 | [Credit pre-analysis](https://github.com/paulolebtag/vonex-credit-pre-analysis) | Evidence report for credit analysts: a full workday becomes ~10 minutes; the analyst still decides | 11,494 automated tests; weekly regression on 29 real cases |
 | [Billing reconciliation](https://github.com/paulolebtag/vonex-cdr-reconciliation) | Reverse-engineered a legacy FoxPro billing check and rebuilt it as Java microservices | 241 of 241 calls matched; proof of concept in 2 days |
 | [toreply.me](https://github.com/paulolebtag/toreply-me-case) | Small-business management through AI agents on WhatsApp (founder) | 620 commits, 299 merged PRs; 15 LLMs benchmarked on 242 real messages |
